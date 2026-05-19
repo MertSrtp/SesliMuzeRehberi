@@ -1,0 +1,6 @@
+# Ignore everything by default
+*
+
+# Allow gitignore and readme
+!.gitignore
+!README.md
